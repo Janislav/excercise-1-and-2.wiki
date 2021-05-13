@@ -16,6 +16,7 @@
     - name: string
     - owner: AccountId
 - Trait
+  - Event
 - Storage
   - Kittens: map dna => Kitty
 - Calls
@@ -31,3 +32,5 @@
   - KittenAlreadyExist:
     - dna: Hash
 - Module
+  - get_kittens
+    - who: AccountId
